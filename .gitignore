@@ -1,0 +1,10 @@
+node_modules/
+dist/
+out/
+tmp/
+test-results/
+playwright-report/
+.vite/
+.playwright/
+*.log
+.DS_Store
